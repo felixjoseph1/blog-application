@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% if title %}
+        <title>Blog - {{title}} page</title>
+    {% else %}
+        <title>Blog</title>
+    {% endif %}
+
+</head>
+<body>
+    {% block content %}  <!--content is the name of block -->
+        
+    {% endblock content %}
+</body>
+</html>
